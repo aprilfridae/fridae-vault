@@ -1,0 +1,37 @@
+{
+  "allow_flagged": false,
+  "description": "Humanize text: strip AI-isms and add real voice.",
+  "fridae_category": "Art and assets",
+  "installed_at": 1796885541,
+  "managed_by": "fridae-marketplace",
+  "meta": {
+    "category": "creative",
+    "description": "Official Hermes Agent skill in creative.",
+    "fridae_category": "Art and assets",
+    "html_url": "https://github.com/NousResearch/hermes-agent/blob/main/skills/creative/humanizer/SKILL.md",
+    "id": "hermes:creative/humanizer",
+    "name": "Humanizer",
+    "path": "skills/creative/humanizer/SKILL.md",
+    "raw_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/skills/creative/humanizer/SKILL.md",
+    "repo": "NousResearch/hermes-agent",
+    "slug": "humanizer",
+    "source": "hermes-official",
+    "tags": [
+      "creative"
+    ]
+  },
+  "name": "humanizer",
+  "scan_findings": [],
+  "schema_version": 1,
+  "sha256": "887d5e3467a682da9b166e5293007f8bbbc299f8a6718ae00f26161b7d062b04",
+  "slug": "humanizer",
+  "tags": [
+    "writing",
+    "editing",
+    "humanize",
+    "anti-ai-slop",
+    "voice",
+    "prose",
+    "text"
+  ]
+}
